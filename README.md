@@ -10,7 +10,8 @@ You can reach me directly at tn2621@columbia.edu or bill.nguyentonhoang@gmail.co
 - 10x Hackathon Wins
 - YC Startup School Paris
 - Winner of Grok Bot Student Build Challenge by SpaceXAI
-- MongoDB x Cerebral Valley Honorable Mention 
+- MongoDB x Cerebral Valley Honorable Mention
+- Technical Project Lead at Columbia Software Solutions
 
 <!---
 HahaBill/HahaBill is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

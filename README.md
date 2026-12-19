@@ -6,7 +6,7 @@ I'm an incoming Columbia University student. I love building software and AI :)
 
 You can reach me directly at tn2621@columbia.edu or bill.nguyentonhoang@gmail.com
 
-Founder of 290c at Columbia University: https://290c.org/
+Founder of 290c Labs at Columbia University: https://290c.org/
 
 Some of my past achievements that made me who I'm today: 
 - Google Summer of Code Contributor and Mentor at Joplin and Google DeepMind 🧑‍💻 
@@ -14,7 +14,7 @@ Some of my past achievements that made me who I'm today:
 - YC Startup School Paris
 - Winner of Grok Bot Student Build Challenge by SpaceXAI
 - MongoDB x Cerebral Valley Honorable Mention
-- Technical Project Lead at Columbia Software Solutions
+- Project Manager at Columbia Software Solutions
 
 <!---
 HahaBill/HahaBill is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.

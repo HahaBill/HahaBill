@@ -6,9 +6,9 @@ I'm a AI student at Columbia University. I love building software and AI :)
 
 You can reach me directly at tn2621@columbia.edu or bill.nguyentonhoang@gmail.com
 
-Founder of 290c Labs at Columbia University: https://290c.org/
+Founder of 290c Labs at Columbia University: https://290c.org/, entering into my research era. Competing now on Kaggle: https://www.kaggle.com/hahabill
 
-Some of my past achievements that made me who I'm today: 
+Some of my past achievements that made me who I'm today as an engineer: 
 - Google Summer of Code Contributor and Mentor at Joplin and Google DeepMind 🧑‍💻 
 - 10x Hackathon Wins
 - YC Startup School Paris
